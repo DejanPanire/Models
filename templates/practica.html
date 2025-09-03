@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/css.css">
+    <title>practica</title>
+</head>
+<body class="fondo">
+    <h1>Mi tienda</h1>
+    {% for nombre in nombres%}
+        <p>{{ for.loop.counter}}: {{nombre}}</p>
+        {%if nombres%}
+            <p>usuario registrad</p>
+        {%else%}
+            <p>invitado</p>
+        {%endif%} 
+    {%endfor%}
+
+    <img src="{% static 'img/imagen.jpg' %}">
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practica2</title>
+</head>
+<body>
+    {%if employee %}
+    <table class="table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>nombre</th>
+                <th>email</th>
+                <th>fono</th>
+            </tr>
+        </thead>
+        <tbody>
+            {%for template in employee%}
+            <tr>
+                <td scope="row">{{template.id}}</td>
+                <td scope="row">{{template.nombre}}</td>
+                <td scope="row">{{template.email}}</td>
+                <td scope="row">{{template.fono}}</td>
+            </tr>
+            {%endfor%}
+        </tbody>
+    </table>
+    {%else%}
+    <div><p>no hay empleados</p></div>
+    {%endif%}
+</body>
+</html>
